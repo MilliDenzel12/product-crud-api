@@ -1,0 +1,13 @@
+{
+  "name": "product-crud-api",
+  "version": "1.0.0",
+  "description": "A beginner-friendly Product CRUD API built with Express.js and in-memory storage.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
